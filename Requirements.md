@@ -1,6 +1,7 @@
 # Features
 
 ### MVP Features
+- (**UI**)Design User Interface
 - (**NEW**)Create New List 
 - (**ADD**)Add Items to List 
 - (**DELI**)Delete Items From List 
