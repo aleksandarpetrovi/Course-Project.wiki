@@ -15,3 +15,7 @@
 | Test TITL        | Test option to add title                                       | Phase 4                       | 1                               | 5                 | UI, NEW, TITL              |
 | INSPQ            | Create inspirational quotes to pop up when items are completed | Phase 4                       | 5                               | 10                | UI, NEW, ADD, CHECK        |
 | Test INSPQ       | Test the inspriational quotes                                  | Phase 4                       | 2                               | 8                 | UI, NEW, ADD, CHECK, INSPQ |
+
+----
+
+https://user-images.githubusercontent.com/71899121/96535574-556f3580-124f-11eb-9549-ab21ebb7e73f.png
