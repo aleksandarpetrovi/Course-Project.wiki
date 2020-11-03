@@ -1,3 +1,5 @@
+# Table
+
 | Task Identifiers | Task Name/Description                                          | Parent Requirement Identifier | Effort Estimate(in person-days) | Duration(in days) | Dependencies               |
 |------------------|----------------------------------------------------------------|-------------------------------|---------------------------------|-------------------|----------------------------|
 | UI               | Create UI for to-do list app                                   | Phase 1                       | 4                               | 10                 | N/A                        |
@@ -18,4 +20,5 @@
 
 ----
 
+# Gantt Chart
 https://user-images.githubusercontent.com/71899121/96535574-556f3580-124f-11eb-9549-ab21ebb7e73f.png
