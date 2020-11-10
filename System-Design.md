@@ -30,3 +30,4 @@ The idea to use a Singleton Pattern was to ensure that only one instance of the 
 
 ![Delete-Task](https://user-images.githubusercontent.com/71899121/98722871-d69d8200-234e-11eb-9c68-024567098d0e.png)
 
+![Tasks-Completed-With-Quote](https://user-images.githubusercontent.com/71899121/98723094-23815880-234f-11eb-8df5-37750d3c923e.png)
