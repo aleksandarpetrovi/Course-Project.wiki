@@ -11,3 +11,8 @@
 
 ### Singleton Pattern
 The idea to use a Singleton Pattern was to ensure that only one instance of the UI is loaded up in order to ensure that you cannot open multiple instances of the program. This allows the one user to implement that changes to their lists as needed and avoid having other people making changes at the same time on the same device, resulting in problems with saving the contents of lists. This pattern can be found in the "Singleton" class where we can only generate one instance of the Home Page per the **getInstanceHP()** method.
+
+# UI Examples
+
+![1-Homepage](https://user-images.githubusercontent.com/71899121/98718313-87098700-234b-11eb-8e06-acefde86cbc1.png)
+
