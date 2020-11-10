@@ -24,3 +24,5 @@ The idea to use a Singleton Pattern was to ensure that only one instance of the 
 
 ![5-New-List](https://user-images.githubusercontent.com/71899121/98722203-47906a00-234e-11eb-81e9-f9ec3e68175a.png)
 
+![6-Tasks-Added](https://user-images.githubusercontent.com/71899121/98722530-655dcf00-234e-11eb-8369-97373b1687c6.png)
+
