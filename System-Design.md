@@ -20,4 +20,5 @@ The idea to use a Singleton Pattern was to ensure that only one instance of the 
 
 ![Homepage-With-Lists-Right-Click-List](https://user-images.githubusercontent.com/71899121/98721305-f8e2d000-234d-11eb-8503-433ceaf8ffd2.png)
 
+![Add-List](https://user-images.githubusercontent.com/71899121/98721628-1fa10680-234e-11eb-997a-25f002b25f34.png)
 
