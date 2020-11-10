@@ -28,3 +28,5 @@ The idea to use a Singleton Pattern was to ensure that only one instance of the 
 
 ![7-Tasks-Completed](https://user-images.githubusercontent.com/71899121/98722622-858d8e00-234e-11eb-9940-45e91bf8952b.png)
 
+![Delete-Task](https://user-images.githubusercontent.com/71899121/98722871-d69d8200-234e-11eb-9c68-024567098d0e.png)
+
