@@ -18,5 +18,6 @@ The idea to use a Singleton Pattern was to ensure that only one instance of the 
 
 ![2-Homepage-With-Lists](https://user-images.githubusercontent.com/71899121/98718435-af918100-234b-11eb-9990-1441201ab89c.png)
 
+![Homepage-With-Lists-Right-Click-List](https://user-images.githubusercontent.com/71899121/98721305-f8e2d000-234d-11eb-8503-433ceaf8ffd2.png)
 
 
