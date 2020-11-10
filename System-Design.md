@@ -5,5 +5,4 @@
 
 # UML Sequence Diagram
 
-![UML Class Diagram (Project 2) - UML Sequence](https://user-images.githubusercontent.com/71899121/97953166-e91b2880-1d5c-11eb-9026-ba9b51747056.png)
-
+![Copy of UML Sequence Diagram (Project 2) Corrected - UML Sequence](https://user-images.githubusercontent.com/71899121/98613073-c932ba00-22b2-11eb-81fe-d8e120dc375e.png)
